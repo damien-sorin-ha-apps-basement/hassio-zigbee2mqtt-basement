@@ -1,5 +1,5 @@
 {
   "name": "Home Assistant App: Zigbee2MQTT (main)",
-  "url": "https://github.com/zigbee2mqtt/hassio-zigbee2mqtt",
+  "url": "https://github.com/damien-sorin-ha-apps-main/hassio-zigbee2mqtt-main",
   "maintainer": "Koen Kanters <koenkanters94@gmail.com>"
 }
